@@ -1,0 +1,7 @@
+{
+  "name": "Copy of lastest on 09th dec",
+  "description": "AI-Powered Medical Imaging Analysis using Gemini to provide preliminary diagnostics, reasoning, and risk assessment.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
